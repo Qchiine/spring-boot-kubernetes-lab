@@ -1,0 +1,7 @@
+﻿target/*
+!target/demo-k8s.jar
+.idea/
+*.iml
+.git/
+k8s/
+docs/
